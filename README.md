@@ -14,13 +14,14 @@
 
 </div>
 
-把默认的扁平 tmux 状态栏变成一排**浮空胶囊**：每个分段（会话、窗口名、路径、内存、CPU、电池、时钟）都用 Nerd Font 圆角帽 ` … ` 包起来，胶囊之间透明间隔，没有 powerline 斜线、也没有整条实心背景。
+把默认的扁平 tmux 状态栏变成一排**浮空胶囊**：每个分段（会话、窗口名、路径、内存、CPU、电池、时钟）都用 Nerd Font 圆角帽（rounded half-circle caps）包起来，胶囊之间透明间隔，没有 powerline 斜线、也没有整条实心背景。
+
+![tmux pill status bar](screenshot.jpg)
 
 ## 目录
 
 - [Overview](#overview)
 - [Features](#-features)
-- [Screenshot](#screenshot)
 - [Quick Start](#quick-start)
 - [Installation](#installation)
 - [Usage](#usage)
@@ -44,10 +45,6 @@
 - ⌨️ **前缀反馈** — 按下 prefix 时会话胶囊变红
 - 📊 **系统监控** — 右侧显示内存、CPU、电池（低于 20% 变红）、日期时间
 - 🧩 **配套 Neovim 状态栏** — 附带同款胶囊风格的 `lualine.lua`（lazy.nvim 插件 spec）
-
-## Screenshot
-
-![tmux pill status bar](screenshot.jpg)
 
 ## Quick Start
 
@@ -73,7 +70,7 @@ tmux
 | 依赖 | 版本 / 说明 |
 | --- | --- |
 | tmux | ≥ 3.2（在 3.5 上测试过） |
-| Nerd Font | 必需，用于图标和圆角帽 `` / `` |
+| Nerd Font | 必需，用于图标和圆角帽 |
 | TPM | 可选，但电池 / CPU / 内存插件依赖它 |
 | git | 克隆仓库和安装插件 |
 
@@ -177,3 +174,7 @@ set -g status-interval 1
 - 基于 [naivecynics/primary-tmux](https://github.com/naivecynics/primary-tmux)（其仓库未附带 LICENSE）。
 - 配色来自 [Catppuccin](https://catppuccin.com/) Mocha 调色板。
 - 图标来自 [Nerd Fonts](https://www.nerdfonts.com/)。
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=xluyang/tmux-pill-status-bar&type=Date)](https://star-history.com/#xluyang/tmux-pill-status-bar&Date)
